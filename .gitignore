@@ -1,0 +1,13 @@
+# Build outputs
+/build/
+cmake-build-*/
+linux-sim
+*.o
+*.out
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
